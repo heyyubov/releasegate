@@ -16,6 +16,14 @@ Current product direction:
 - audit-ready evidence handling
 - broker-side release verification
 
-This repository is intentionally minimal.
+Why this matters:
+- customs friction starts before filing, not after reporting
+- threshold tracking breaks when it lives in spreadsheets
+- missing evidence should block movement, not create a later clean-up exercise
+
+This repository is intentionally minimal and public-safe.
 
 The production product, interface, and internal control logic are under private development.
+
+For early access or partnership inquiries:
+- founder contact available on request
