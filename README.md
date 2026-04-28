@@ -26,4 +26,4 @@ This repository is intentionally minimal and public-safe.
 The production product, interface, and internal control logic are under private development.
 
 For early access or partnership inquiries:
-- founder contact available on request
+- hamid@eyyubov.com
